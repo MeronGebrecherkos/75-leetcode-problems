@@ -1,0 +1,1 @@
+ Arrays and strings are fundamental data structures used to store and manipulate collections of data. Problems in this section mainly involve accessing, searching, comparing, and modifying elements efficiently.
